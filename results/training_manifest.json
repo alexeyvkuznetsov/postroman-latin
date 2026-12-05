@@ -1,0 +1,51 @@
+{
+  "period": "450–800 CE",
+  "corpora": {
+    "plain": "4c98b49a3f14f8ec5271762620728166b9681fed18ed80e36b1c946f20aa70e9",
+    "pos": "1a1874081cc3b186d24f399ec88357ab808fd00143cd5eaad284a20a58215086"
+  },
+  "parameters": {
+    "vector_size": 100,
+    "window": 5,
+    "epochs": 10,
+    "negative": 5,
+    "sample": 0.001,
+    "workers": 1,
+    "sg": 0,
+    "min_n": 0,
+    "max_n": 0,
+    "bucket": 0,
+    "shrink_windows": true,
+    "cbow_mean": 1,
+    "hs": 0,
+    "alpha": 0.025,
+    "min_alpha": 0.0001,
+    "sorted_vocab": 1
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "min_counts": [
+    5,
+    50
+  ],
+  "topn": 15,
+  "anchors_sha256": "6295657333e0bf74bde4237d7a49476b8a68df2356620be71b649ef1ca10633f",
+  "versions": {
+    "python": "3.12.8",
+    "gensim": "4.4.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "initial_hash": "crc32",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

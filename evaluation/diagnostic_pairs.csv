@@ -1,0 +1,19 @@
+word1,word2,pos1,pos2,relation
+urbs,oppidum,urbs@NN,oppidum@NN,relatedness
+pater,mater,pater@NN,mater@NN,kinship
+rex,regnum,rex@NN,regnum@NN,institution
+monachus,monasterium,monachus@NN,monasterium@NN,institution
+dominus,seruus,dominus@NN,seruus@NN,social roles
+uita,mors,uita@NN,mors@NN,contrast
+lux,tenebrae,lux@NN,tenebrae@NN,contrast
+aqua,ignis,aqua@NN,ignis@NN,contrast
+episcopus,presbyter,episcopus@NN,presbyter@NN,institution
+populus,plebs,populus@NN,plebs@NN,community
+gens,natio,gens@NN,natio@NN,community
+populus,gens,populus@NN,gens@NN,community
+populus,natio,populus@NN,natio@NN,community
+plebs,gens,plebs@NN,gens@NN,community
+plebs,natio,plebs@NN,natio@NN,community
+ciuitas,ecclesia,ciuitas@NN,ecclesia@NN,community
+ecclesia,congregatio,ecclesia@NN,congregatio@NN,community
+societas,congregatio,societas@NN,congregatio@NN,community

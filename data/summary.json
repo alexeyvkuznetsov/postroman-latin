@@ -1,0 +1,37 @@
+{
+  "period": "450–800 CE",
+  "documents": 2105,
+  "formats": {
+    "pos": {
+      "tokens": 5220742,
+      "sequences": 235433,
+      "vocabulary": 35310,
+      "vocab_min5": 19764,
+      "vocab_min10": 15003,
+      "vocab_min50": 7003
+    },
+    "plain": {
+      "tokens": 5220742,
+      "sequences": 235433,
+      "vocabulary": 31837,
+      "vocab_min5": 17932,
+      "vocab_min10": 13776,
+      "vocab_min50": 6666
+    }
+  },
+  "nonempty_documents": 2105,
+  "empty_documents": [],
+  "removed_personalname": 481,
+  "removed_empty_sequences": 2,
+  "exact_duplicate_groups": {
+    "pos": 0,
+    "plain": 0
+  },
+  "corpus_pos_sha256": "1a1874081cc3b186d24f399ec88357ab808fd00143cd5eaad284a20a58215086",
+  "corpus_plain_sha256": "4c98b49a3f14f8ec5271762620728166b9681fed18ed80e36b1c946f20aa70e9",
+  "lemma_corrections": {
+    "count": 945,
+    "documents": 250,
+    "sha256": "779ed683524ecfbc96535ac89731990056e411624172d1479751652f8cb0bf21"
+  }
+}

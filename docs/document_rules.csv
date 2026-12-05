@@ -1,0 +1,125 @@
+﻿id,decision,reason,preferred_id,author,title,date,candidate_words
+7162363_pl_100_69,exclude,Exact normalized surface duplicate; prefer higher lemma-attribute coverage,66165_100_69,,,,
+lta_mgh_hilfsm_15_06,exclude,Exact normalized surface duplicate in audit,16226001_06_karoli_regis_capitula_ad_arnonem_archiepiscopum_salisburgensem_directa_ca_a_798_799,,,,
+lta_mgh_hilfsm_15_01,exclude,Exact normalized surface duplicate in audit,16225996_01_childeberti_i_regis_edictum_a_538,,,,
+lta_mgh_hilfsm_15_04,exclude,Exact normalized surface duplicate in audit,16225999_04_capitulum_post_decretum_vermeriense_conferendum_a_756_768,,,,
+16488353_bsb00000771_mgh_ss_rer_germ_49_001,exclude,Exact normalized surface duplicate in audit,24576751_bsb0000771_mgh_ss_rer_germ_49_000_pauli_historia-f001,,,,
+lta_mgh_hilfsm_15_02,exclude,Exact normalized surface duplicate in audit,16225997_02_praeceptiones_chlodowici_ii_a_647_653,,,,
+lta_mgh_hilfsm_15_05,exclude,Exact normalized surface duplicate in audit,16226000_05_recordatio_ad_inquirendum_de_negotio_clericorum_a_754_789,,,,
+64891_071_7181,exclude,Alternative edition; prefer previously selected edition,MGH libri historiarum decem f001-f011,,,,
+64895_071_7185,exclude,Alternative edition; prefer previously selected edition,23383706_bsb00000749_mgh_ss_rer_merov_2_01_chron_fred_cum_cont,,,,
+64320_051_6546,exclude,Alternative edition; prefer previously selected edition,16489189_dlt000345,,,,
+65862_094_8217,hold,Two editions; textual attribution needs verification,,,,,
+65030_073_7320,hold,Date of Latin translation (Billius) not verified,,,,,
+64753_066_7016,hold,Remaining text after COMMENTARIUS removal requires comparison with independent Regula edition,,,,,
+15531195_bsb00000637_mgh_conc_2_1_24c2,exclude,No words remaining after universal filter,,,,,
+16473027_mgh_epp_2_09_231_599,exclude,No words remaining after universal filter,,,,,
+16470070_mgh_epp_1_05_52_594,exclude,No words remaining after universal filter,,,,,
+15748452_bsb00000636_mgh_conc_1_08,exclude,No words remaining after universal filter,,,,,
+15748463_bsb00000636_mgh_conc_1_18,exclude,No words remaining after universal filter,,,,,
+15748471_bsb00000636_mgh_conc_1_24,exclude,No words remaining after universal filter,,,,,
+15748473_bsb00000636_mgh_conc_1_26,exclude,No words remaining after universal filter,,,,,
+15748474_bsb00000636_mgh_conc_1_27,exclude,No words remaining after universal filter,,,,,
+15748479_bsb00000636_mgh_conc_1_32,exclude,No words remaining after universal filter,,,,,
+15748480_bsb00000636_mgh_conc_1_33,exclude,No words remaining after universal filter,,,,,
+15748481_bsb00000636_mgh_conc_1_34,exclude,No words remaining after universal filter,,,,,
+15748482_bsb00000636_mgh_conc_1_35,exclude,No words remaining after universal filter,,,,,
+15748483_bsb00000636_mgh_conc_1_36,exclude,No words remaining after universal filter,,,,,
+15748484_bsb00000636_mgh_conc_1_37,exclude,No words remaining after universal filter,,,,,
+15748485_bsb00000636_mgh_conc_1_38,exclude,No words remaining after universal filter,,,,,
+15748486_bsb00000636_mgh_conc_1_39,exclude,No words remaining after universal filter,,,,,
+15748488_bsb00000636_mgh_conc_1_41,exclude,No words remaining after universal filter,,,,,
+15748493_bsb00000636_mgh_conc_1_46,exclude,No words remaining after universal filter,,,,,
+15748494_bsb00000636_mgh_conc_1_47,exclude,No words remaining after universal filter,,,,,
+15748495_bsb00000636_mgh_conc_1_48,exclude,No words remaining after universal filter,,,,,
+15748501_bsb00000636_mgh_conc_1_53,exclude,No words remaining after universal filter,,,,,
+15748502_bsb00000636_mgh_conc_1_54,exclude,No words remaining after universal filter,,,,,
+15748503_bsb00000636_mgh_conc_1_55,exclude,No words remaining after universal filter,,,,,
+15531164_bsb00000637_mgh_conc_2_1_08,exclude,No words remaining after universal filter,,,,,
+15531165_bsb00000637_mgh_conc_2_1_09,exclude,No words remaining after universal filter,,,,,
+15531176_bsb00000637_mgh_conc_2_1_17,exclude,No words remaining after universal filter,,,,,
+16466683_mgh_epp_3_08_015_758,exclude,No words remaining after universal filter,,,,,
+15531167_bsb00000637_mgh_conc_2_1_11a,exclude,No words remaining after universal filter,,,,,
+23384434_bsb00000824_mgh_aa_12_000_i_00_brief_____bersicht,exclude,Register / letter list: exclude ancillary list to avoid repeated context; retain individual letters,,,,,
+23384060_bsb00000824_mgh_aa_12_047_ii_00_brief_____bersicht,exclude,Register / letter list: exclude ancillary list to avoid repeated context; retain individual letters,,,,,
+23384102_bsb00000824_mgh_aa_12_089_iii_00_brief_____bersicht,exclude,Register / letter list: exclude ancillary list to avoid repeated context; retain individual letters,,,,,
+23384155_bsb00000824_mgh_aa_12_143_iv_00_brief_____bersicht,exclude,Register / letter list: exclude ancillary list to avoid repeated context; retain individual letters,,,,,
+23384207_bsb00000824_mgh_aa_12_195_v_00_brief_____bersicht,exclude,Register / letter list: exclude ancillary list to avoid repeated context; retain individual letters,,,,,
+23384252_bsb00000824_mgh_aa_12_240_vi_00_brief_____bersicht,exclude,Register / letter list: exclude ancillary list to avoid repeated context; retain individual letters,,,,,
+23384429_bsb00000824_mgh_aa_12_266_vii_00_brief_____bersicht,exclude,Register / letter list: exclude ancillary list to avoid repeated context; retain individual letters,,,,,
+23384327_bsb00000824_mgh_aa_12_315_viii_00_brief_____bersicht,exclude,Register / letter list: exclude ancillary list to avoid repeated context; retain individual letters,,,,,
+23384324_bsb00000824_mgh_aa_12_349_ix_00_brief_____bersicht,exclude,Register / letter list: exclude ancillary list to avoid repeated context; retain individual letters,,,,,
+24338122_bsb00000824_mgh_aa_12_375_x_00_brief_____bersicht,exclude,Register / letter list: exclude ancillary list to avoid repeated context; retain individual letters,,,,,
+24338158_bsb00000824_mgh_aa_12_411_xi_00_brief_____bersicht,exclude,Register / letter list: exclude ancillary list to avoid repeated context; retain individual letters,,,,,
+24338200_bsb00000824_mgh_aa_12_453_xii_00_brief_____bersicht,exclude,Register / letter list: exclude ancillary list to avoid repeated context; retain individual letters,,,,,
+16468000_mgh_epp_3_09_03_740,exclude,"Identical prepared token sequences to Codex Carolinus ep. 2 (641 tokens); prefer coherent date and collection metadata, source attribution remains to be verified",16467272_mgh_epp_3_08_002_740,,,,
+15531194_bsb00000637_mgh_conc_2_1_24c1,exclude,"Catalog title explicitly identifies German version, outside Latin corpus",,,,,
+64358_053_6584,include,Catalog dating within period; retained after text-overlap screening,,Arnobius junior,Conflictus de Deo Trino et Uno,454 ca.,25706
+62755_002_4879,hold,"420–450: no secure date at or after 450; boundary candidate, not included by default",,Auctor incertus (Theology),Adversus Marcionem (Carmen adversus Marcionitas),420-450,9359
+16466817_mgh_epp_3_03_23_460,include,Catalog dating within period; retained after text-overlap screening,,Auspicius Tullensis ecclesiae episcopus,"MGH Epp. 3, III - Epistolae Austrasiacae - ep. 23",460,583
+64491_058_6717,include,Catalog dating within period; retained after text-overlap screening,,Cerealis Castellensis,Contra Maximianum Arianum,480 ca,4838
+62952_007_7149,hold,"350–450: broad dating, no secure assignment to period",,Coelius Symphosius,Aenigmata,350-450,2449
+23383840_bsb00000754_mgh_ss_rer_merov_6_11_vita_germani,include,Catalog dating within period; retained after text-overlap screening,,Constantius,Vita Germani episcopi Autissiodorensis,475-480,6530
+16465720_mgh_epp_3_01_12_450,include,Explicit date 450.04 supersedes erroneous sort year 540,,Episcopi diversi,"MGH Epp. 3, I - Epistolae Arelatenses genuinae - ep. 12",450.04,768
+23383725_bsb00000750_mgh_ss_rer_merov_3_03_passio_acaunensium,include,"Approximate date c.450 (LTA; https://www.persee.fr/doc/shf_0000-0000_1901_num_1_1_849_t1_0336_0003); retain authorial letter, exclude apparatus appendix",,Eucherius episcopus Lugdensis,Passio Acaunensium martyrium,450 ca.,1913
+64502_058_6728,include,"Felix III (catalog II) collection includes associated late antique material and other authors; remove clearly modern editorial sections and parallel Greek blocks, retain ancient associated documents with caveat",,Felix II. papa,Epistolae et decreta,483-492,26486
+16465730_mgh_epp_3_01_22_494,include,Catalog dating within period; retained after text-overlap screening,,Gelasius I. papa,"MGH Epp. 3, I - Epistolae Arelatenses genuinae - ep. 22",494.08.23,187
+16465724_mgh_epp_3_01_16_462,include,Catalog dating within period; retained after text-overlap screening,,Hilarius papa,"MGH Epp. 3, I - Epistolae Arelatenses genuinae - ep. 16",462.01.25,150
+16465725_mgh_epp_3_01_17_462,include,Catalog dating within period; retained after text-overlap screening,,Hilarius papa,"MGH Epp. 3, I - Epistolae Arelatenses genuinae - ep. 17",462.02 ineunte,233
+16465726_mgh_epp_3_01_18_462,include,Catalog dating within period; retained after text-overlap screening,,Hilarius papa,"MGH Epp. 3, I - Epistolae Arelatenses genuinae - ep. 18",462.12.03,887
+16465727_mgh_epp_3_01_19_463,include,Catalog dating within period; retained after text-overlap screening,,Hilarius papa,"MGH Epp. 3, I - Epistolae Arelatenses genuinae - ep. 19",463.10.10,182
+16465728_mgh_epp_3_01_20_463,include,Catalog dating within period; retained after text-overlap screening,,Hilarius papa,"MGH Epp. 3, I - Epistolae Arelatenses genuinae - ep. 20",463-464,271
+16465729_mgh_epp_3_01_21_464,include,Catalog dating within period; retained after text-overlap screening,,Hilarius papa,"MGH Epp. 3, I - Epistolae Arelatenses genuinae - ep. 21",464.02.25,765
+16465723_mgh_epp_3_01_15_462,include,Catalog dating within period; retained after text-overlap screening,,Hilarus papa,"MGH Epp. 3, I - Epistolae Arelatenses genuinae - ep. 15",462.11.03,142
+65083_074_7373,include,Catalog dating within period; retained after text-overlap screening,,Idatius Aquae Flaviensis,Chronicon,470 ante,6522
+64317_051_6543,exclude,Alternative edition of Hydatius chronicle; retain PL 74 65083_074_7373 (complete longer text with authorial preface; provisional editorial choice),,Idatius Aquae Flaviensis episcopus,Chronicon,(468 post),5864
+64318_051_6544,include,"Consularia Constantinopolitana / Descriptio consulum, final entries to 468; disputed traditional attribution to Hydatius, not a second edition of Chronicon; https://kfhist.awk.nrw.de/text/G1/text",,Idatius Aquae Flaviensis episcopus,Descriptio consulum,(468 post),7508
+15513916_nov_anthem_mommsen01,include,Catalog dating within period; retained after text-overlap screening,,Leo I. imperator; Anthemius imperator,Novella 01 De mulieribus quae servis propriis vel libertis se iunxerunt et de naturalibus filiis,468.02.21,563
+15513875_nov_anthem_mommsen02,include,Catalog dating within period; retained after text-overlap screening,,Leo I. imperator; Anthemius imperator,Novella 02 De confirmatione legis domini nostri Leonis augusti,468.03.19,129
+15513855_nov_anthem_mommsen03,include,Catalog dating within period; retained after text-overlap screening,,Leo I. imperator; Anthemius imperator,Novella 03 De bonis vacantibus,468.03.19,648
+15513818_nov_sever_mommsen01,include,Catalog dating within period; retained after text-overlap screening,,Leo I. imperator; Flavius Libius Severus imperator,Novella 01 De testamentis clericorum,463.02.20,425
+15513795_nov_sever_mommsen02,include,Catalog dating within period; retained after text-overlap screening,,Leo I. imperator; Flavius Libius Severus imperator,Novella 02,465.09.25,115
+15513864_nov_maior_mommsen03,include,Catalog dating within period; retained after text-overlap screening,,Leo I. imperator; Maiorianus imperator,Novella 03 DE DEFENSORIBVS CIVITATVM,458.05.08,218
+15513884_nov_maior_mommsen04,include,Catalog dating within period; retained after text-overlap screening,,Leo I. imperator; Maiorianus imperator,Novella 04 DE AEDIFCIIS PVBILICS,458.07.11,291
+15513894_nov_maior_mommsen05,include,Catalog dating within period; retained after text-overlap screening,,Leo I. imperator; Maiorianus imperator,Novella 05 DE BONIS CADVCIS SIVE PROSCRIPTORVM,458.09.04,226
+15513735_nov_maior_mommsen06,include,Catalog dating within period; retained after text-overlap screening,,Leo I. imperator; Maiorianus imperator,Novella 06 DE SANCTIMONIALIBVS VEL VIDVIS ET DE SVCCESSIONIBVS EARVM,458.10.26,1326
+15513830_nov_maior_mommsen07,include,Catalog dating within period; retained after text-overlap screening,,Leo I. imperator; Maiorianus imperator,Novella 07 [=brev. I] DE CVRIALIBVS ET DE AGNATIONE VEL DISTRACTIONE RAEDIORVM EORVM ET DE CETERIS NEGOTIISiis,458.11.06,1913
+15513889_nov_maior_mommsen08,exclude,No words after universal filtering; title-only record,,Leo I. imperator; Maiorianus imperator,Novella 08 DE REDDITO IVRE ARMORVM,*; (no date provided),0
+15513739_nov_maior_mommsen09,include,Catalog dating within period; retained after text-overlap screening,,Leo I. imperator; Maiorianus imperator,Novella 09 DE ADVLTERIIS,459.04.17,233
+15513760_nov_maior_mommsen10,exclude,No words after universal filtering; title-only record,,Leo I. imperator; Maiorianus imperator,Novella 10 NEQVE SENATOREM VRBIS ROMAE NEQVE ECCLESIAM EX TESTAMENTO SIBI A CERTIS PERSONIS ALIQVID RELICTVM FISCO INFERRE COGENDVM ET DE POPVLIS VRBICIS,*; (no date provided),0
+15513828_nov_maior_mommsen11,include,Catalog dating within period; retained after text-overlap screening,,Leo I. imperator; Maiorianus imperator,Novella 11 [= brev. II] DE EPISCOPALI IVDICIO ET NE QVIS INVITVS CLERICVS ORDINETVR VEL DE CETERIS NEGOTIIS,460.03.28,271
+15513825_nov_maior_mommsen12,exclude,No words after universal filtering; title-only record,,Leo I. imperator; Maiorianus imperator,Novella 12 DE AVRIGIS ET SEDITIOSIS,*; (no date provided),0
+16465721_mgh_epp_3_01_13_450,include,Explicit date 450.05.05 supersedes erroneous sort year 540,,Leo I. papa,"MGH Epp. 3, I - Epistolae Arelatenses genuinae - ep. 13",450.05.05,298
+16465722_mgh_epp_3_01_14_450,include,Catalog dating within period; retained after text-overlap screening,,Leo I. papa,"MGH Epp. 3, I - Epistolae Arelatenses genuinae - ep. 14",450.05.05,163
+16465775_mgh_epp_3_02_08_450,hold,MGH designates letter spurious; nominal date 450 does not establish composition date,,Leo I. papa,"MGH Epp. 3, II - Epistolae Viennenses spuriae - ep. 08",450.01.06,108
+15513922_nov_maior_mommsen01,include,Catalog dating within period; retained after text-overlap screening,,Maiorianus imperator,Novella 01 DE ORTV IMPERII DOMINI MAIORIANI A.,458.01.11,234
+15513789_nov_maior_mommsen02,include,Catalog dating within period; retained after text-overlap screening,,Maiorianus imperator,Novella 02 DE INDVLGENTIIS RELIGQVORVM,458.03.10,908
+63694_027_5789,exclude,"Alternative shorter Prosper chronicle recension; retain PL 51 64299_051_6525, one version per work (not an exact duplicate)",,Prosper Aquitanus,Chronicon Prosperi Aquitanici,455,3189
+64299_051_6525,include,"Retain full late recension of Prosper; includes authorial epitome of Jerome, not a modern commentary; https://kfhist.awk.nrw.de/text/G5",,Prosper Aquitanus,Chronicum integrum (or: Epitoma Chronicorum),(412-455 ?),16084
+64064_042_6252,exclude,Contra Iudaeos commonly dated 439; catalog ante 453 is not composition date,,Quodvultdeus (Augustinus Hipponensis?),"Contra Judaeos, paganos et Arianos",453 ante,7728
+63942_040_6130,hold,Credal sermons usually placed before 439; attribution and dating uncertain; https://oxfordpatristics.blogspot.com/2015/04/marie-claude-larcher-datation-of.html,,Quodvultdeus (Augustinus Hipponensis?),Sermo II de symbolo,453 ante,8628
+63943_040_6131,hold,Credal sermons usually placed before 439; attribution and dating uncertain; https://oxfordpatristics.blogspot.com/2015/04/marie-claude-larcher-datation-of.html,,Quodvultdeus (Augustinus Hipponensis?),Sermo III de symbolo,453 ante,4514
+63944_040_6132,hold,Credal sermons usually placed before 439; attribution and dating uncertain; https://oxfordpatristics.blogspot.com/2015/04/marie-claude-larcher-datation-of.html,,Quodvultdeus (Augustinus Hipponensis?),Sermo IV de symbolo,453 ante,4577
+16465764_mgh_epp_3_03_01_486,include,Catalog dating within period; retained after text-overlap screening,,Remigius Remensis ecclesiae episcopus,"MGH Epp. 3, III - Epistolae Austrasiacae - ep. 01",486 (?) ante,244
+16465748_mgh_epp_3_03_02_486,include,Catalog dating within period; retained after text-overlap screening,,Remigius Remensis ecclesiae episcopus,"MGH Epp. 3, III - Epistolae Austrasiacae - ep. 02",486 (?),182
+23383854_bsb00000785_mgh_aa_11_01_3_tim__ad_eccl,exclude,"Ad ecclesiam usually dated c. 440 (Oxford Research Encyclopedia, https://academic.oup.com/edited-volume/61673/chapter-abstract/550496388)",,Salvianus Massiliensis,Ad ecclesiam libri IIII,450 ca.,22062
+23383852_bsb00000785_mgh_aa_11_01_gub_dei,include,Boundary exception: LTA c.450; scholarly range 440–450; https://www.biblindex.org/en/work-editions/work-edition-32da5aa9,,Salvianus Massiliensis,De gubernatione Dei,450 ca.,44627
+23383853_bsb00000785_mgh_aa_11_01_2_epp,hold,Mixed dates within letter collection; individual dating needed (including letters before 450),,Salvianus Massiliensis,Epistolae,450 ca.,5383
+64355_053_6581,exclude,Alternative edition of Salvian letters; MGH edition preferred if collection is subsequently admitted,,Salvianus Massiliensis,Epistolae,(450 ca.),5428
+16465731_mgh_epp_3_01_23_499,include,Catalog dating within period; retained after text-overlap screening,,Symmachus papa,"MGH Epp. 3, I - Epistolae Arelatenses genuinae - ep. 23",499.10.21,189
+15513804_nov_valent_mommsen01,include,Catalog dating within period; retained after text-overlap screening,,Theodosius II. imperator; Valentinianus III. imperator,Novella 01 DE INDVLGENTIIS RELIQUORVM,438.07.08; 440 / 441 ?; 450.03.05,1028
+15513879_nov_valent_mommsen02,include,Catalog dating within period; retained after text-overlap screening,,Theodosius II. imperator; Valentinianus III. imperator,Novella 02 DE POSTULANDO,442.08.13; 443.08.17; 454.10.28,787
+15513753_nov_valent_mommsen29,include,Catalog dating within period; retained after text-overlap screening,,Theodosius II. imperator; Valentinianus III. imperator,Novella 29 DE NAVICVLARIIS AMNICIS,450.04.24 (?),161
+15513757_nov_valent_mommsen30,include,Catalog dating within period; retained after text-overlap screening,,Theodosius II. imperator; Valentinianus III. imperator,Novella 30 DE LAMPADARIIS,450.10.03,151
+15513797_nov_valent_mommsen31,include,Catalog dating within period; retained after text-overlap screening,,Theodosius II. imperator; Valentinianus III. imperator,Novella 31BDE COLONIS VAGIS ET DE ADVENIS,451.01.31,839
+15513743_nov_valent_mommsen32,include,Catalog dating within period; retained after text-overlap screening,,Theodosius II. imperator; Valentinianus III. imperator,Novella 32 DE CONFIRMANIS HIS QVAE ADMINISTRANTIBVS VEL PVBLICVM OFFICIVM GERENTIBVS DISTRACTA SVNT VEL DONATA ET DE ADVOCATIS VEL DE CETERIS NEGOTIIS,451.01.31,1153
+15513814_nov_valent_mommsen33,include,Catalog dating within period; retained after text-overlap screening,,Theodosius II. imperator; Valentinianus III. imperator,Novella 33 DE PARENTIBVS QVI FILIOS DISTRAXERVNT ET NE INGENVI BARBARIS VENENDENTVR NEQVE QD TRANSMARINA DVCANTVR,451.01.31,373
+15513868_nov_valent_mommsen34,include,Catalog dating within period; retained after text-overlap screening,,Theodosius II. imperator; Valentinianus III. imperator,Novella 34 DE PRAEDIIS PISTORIIS AFRIS DEPVTANDIS,451.07.13,416
+15513813_nov_valent_mommsen35,include,Catalog dating within period; retained after text-overlap screening,,Theodosius II. imperator; Valentinianus III. imperator,Novella 35 DE EPISCOPALI IVDICIO ET DE DIVERSIS NEGOTIIS,452.04.15,2544
+15513904_nov_valent_mommsen36,include,Catalog dating within period; retained after text-overlap screening,,Theodosius II. imperator; Valentinianus III. imperator,Novella 36 DE SVARIIS BOARIIS ET PECVARIIS,452.06.29,503
+15513837_nov_marcian_mommsen01,include,Catalog dating within period; retained after text-overlap screening,,Valentinianus III. imperator; Marcianus imperator,Novella 01 Neminem exhiberi de provincia ad comitatum nisi ad relationem iudicis a quo fuerit appellatum,450.10.11,892
+15513746_nov_marcian_mommsen02,include,Catalog dating within period; retained after text-overlap screening,,Valentinianus III. imperator; Marcianus imperator,Novella 02 De Indulgentiis reliquorum,450.10.11 post,566
+15513737_nov_marcian_mommsen03,include,Catalog dating within period; retained after text-overlap screening,,Valentinianus III. imperator; Marcianus imperator,Novella 03 De praediis civitatum ominium,451.01.18,361
+15513914_nov_marcian_mommsen04,include,Catalog dating within period; retained after text-overlap screening,,Valentinianus III. imperator; Marcianus imperator,Novella 04 De matrimonio senatorum,454.04.04,621
+15513782_nov_marcian_mommsen05,include,Catalog dating within period; retained after text-overlap screening,,Valentinianus III. imperator; Marcianus imperator,Novella 05 De testamentis clericorum,455.04.23,549
+64470_058_6696,include,Catalog dating within period; retained after text-overlap screening,,Victor Vitensis,Historia persecutionis Africae provinciae,488-489,21328

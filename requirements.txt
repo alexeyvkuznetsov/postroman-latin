@@ -1,0 +1,4 @@
+# Versions recorded in the training manifest (Python 3.12.8).
+gensim==4.4.0
+numpy==2.5.5
+scipy==1.18.1

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this resource, please cite it and acknowledge the underlying Latin Text Archive and LiLa resources as appropriate."
+title: "Postroman Latin: A Lemmatized Corpus and Pretrained Word Embeddings for Latin Texts, 450–800 CE"
+type: software
+authors:
+  - family-names: Kuznetsov
+    given-names: Alexey
+keywords:
+  - Latin
+  - Early Middle Ages
+  - historical semantics
+  - word embeddings
+  - digital humanities
+  - lemmatized corpus
