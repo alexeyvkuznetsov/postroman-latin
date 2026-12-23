@@ -1,0 +1,37 @@
+﻿model,lemma,period,n,mean,sd,minimum,maximum
+postroman_plain_mc5,ciuitas,450 BCE–1 BCE,10,0.0,0.0,0.0,0.0
+postroman_plain_mc5,ciuitas,1–450 CE,10,1.1,0.3,1.0,2.0
+postroman_plain_mc5,ciuitas,450–900 CE,10,1.0,0.0,1.0,1.0
+postroman_plain_mc5,pontifex,450 BCE–1 BCE,10,1.0,0.0,1.0,1.0
+postroman_plain_mc5,pontifex,1–450 CE,10,1.0,0.0,1.0,1.0
+postroman_plain_mc5,pontifex,450–900 CE,10,1.4,0.48989794855663565,1.0,2.0
+postroman_plain_mc5,potestas,450 BCE–1 BCE,10,0.0,0.0,0.0,0.0
+postroman_plain_mc5,potestas,1–450 CE,10,0.0,0.0,0.0,0.0
+postroman_plain_mc5,potestas,450–900 CE,10,0.0,0.0,0.0,0.0
+postroman_plain_mc50,ciuitas,450 BCE–1 BCE,10,0.0,0.0,0.0,0.0
+postroman_plain_mc50,ciuitas,1–450 CE,10,2.8,0.6,2.0,4.0
+postroman_plain_mc50,ciuitas,450–900 CE,10,2.0,0.6324555320336759,1.0,3.0
+postroman_plain_mc50,pontifex,450 BCE–1 BCE,10,1.0,0.0,1.0,1.0
+postroman_plain_mc50,pontifex,1–450 CE,10,1.0,0.0,1.0,1.0
+postroman_plain_mc50,pontifex,450–900 CE,10,2.0,0.4472135954999579,1.0,3.0
+postroman_plain_mc50,potestas,450 BCE–1 BCE,10,0.3,0.45825756949558405,0.0,1.0
+postroman_plain_mc50,potestas,1–450 CE,10,0.3,0.45825756949558405,0.0,1.0
+postroman_plain_mc50,potestas,450–900 CE,10,0.0,0.0,0.0,0.0
+postroman_pos_mc5,ciuitas,450 BCE–1 BCE,10,0.0,0.0,0.0,0.0
+postroman_pos_mc5,ciuitas,1–450 CE,10,1.1,0.3,1.0,2.0
+postroman_pos_mc5,ciuitas,450–900 CE,10,1.0,0.0,1.0,1.0
+postroman_pos_mc5,pontifex,450 BCE–1 BCE,10,1.0,0.0,1.0,1.0
+postroman_pos_mc5,pontifex,1–450 CE,10,1.0,0.0,1.0,1.0
+postroman_pos_mc5,pontifex,450–900 CE,10,1.5,0.5,1.0,2.0
+postroman_pos_mc5,potestas,450 BCE–1 BCE,10,0.1,0.30000000000000004,0.0,1.0
+postroman_pos_mc5,potestas,1–450 CE,10,0.0,0.0,0.0,0.0
+postroman_pos_mc5,potestas,450–900 CE,10,0.0,0.0,0.0,0.0
+postroman_pos_mc50,ciuitas,450 BCE–1 BCE,10,0.0,0.0,0.0,0.0
+postroman_pos_mc50,ciuitas,1–450 CE,10,3.0,0.4472135954999579,2.0,4.0
+postroman_pos_mc50,ciuitas,450–900 CE,10,2.0,0.4472135954999579,1.0,3.0
+postroman_pos_mc50,pontifex,450 BCE–1 BCE,10,1.0,0.0,1.0,1.0
+postroman_pos_mc50,pontifex,1–450 CE,10,1.0,0.0,1.0,1.0
+postroman_pos_mc50,pontifex,450–900 CE,10,1.9,0.3,1.0,2.0
+postroman_pos_mc50,potestas,450 BCE–1 BCE,10,0.4,0.48989794855663565,0.0,1.0
+postroman_pos_mc50,potestas,1–450 CE,10,0.4,0.48989794855663565,0.0,1.0
+postroman_pos_mc50,potestas,450–900 CE,10,0.1,0.30000000000000004,0.0,1.0

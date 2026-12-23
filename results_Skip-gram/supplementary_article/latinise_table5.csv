@@ -1,0 +1,91 @@
+﻿lemma,period,rank,original_word,normalized_word
+ciuitas,450 BCE–1 BCE,1,gens,gens
+ciuitas,450 BCE–1 BCE,2,libertas,libertas
+ciuitas,450 BCE–1 BCE,3,legatio,legatio
+ciuitas,450 BCE–1 BCE,4,servitus,seruitus
+ciuitas,450 BCE–1 BCE,5,societas,societas
+ciuitas,450 BCE–1 BCE,6,ditio,ditio
+ciuitas,450 BCE–1 BCE,7,potens,potens
+ciuitas,450 BCE–1 BCE,8,potentia,potentia
+ciuitas,450 BCE–1 BCE,9,princeps,princeps
+ciuitas,450 BCE–1 BCE,10,status,status
+ciuitas,1–450 CE,1,urbs,urbs
+ciuitas,1–450 CE,2,oppidum,oppidum
+ciuitas,1–450 CE,3,murus,murus
+ciuitas,1–450 CE,4,porta,porta
+ciuitas,1–450 CE,5,provincia,prouincia
+ciuitas,1–450 CE,6,regio,regio
+ciuitas,1–450 CE,7,domus,domus
+ciuitas,1–450 CE,8,castellum,castellum
+ciuitas,1–450 CE,9,uasto,uasto
+ciuitas,1–450 CE,10,Italia,italia
+ciuitas,450–900 CE,1,urbs,urbs
+ciuitas,450–900 CE,2,insula,insula
+ciuitas,450–900 CE,3,uilla,uilla
+ciuitas,450–900 CE,4,oppidum,oppidum
+ciuitas,450–900 CE,5,castrum,castrum
+ciuitas,450–900 CE,6,regio,regio
+ciuitas,450–900 CE,7,castellum,castellum
+ciuitas,450–900 CE,8,uicus,uicus
+ciuitas,450–900 CE,9,Gallia,gallia
+ciuitas,450–900 CE,10,sedes,sedes
+pontifex,450 BCE–1 BCE,1,dedico,dedico
+pontifex,450 BCE–1 BCE,2,Iulius,iulius
+pontifex,450 BCE–1 BCE,3,A.,a.
+pontifex,450 BCE–1 BCE,4,Paulus,paulus
+pontifex,450 BCE–1 BCE,5,Cornelius,cornelius
+pontifex,450 BCE–1 BCE,6,C.,c.
+pontifex,450 BCE–1 BCE,7,aedes,aedes
+pontifex,450 BCE–1 BCE,8,sacerdos,sacerdos
+pontifex,450 BCE–1 BCE,9,nepos,nepos
+pontifex,450 BCE–1 BCE,10,annalis,annalis
+pontifex,1–450 CE,1,sacerdos,sacerdos
+pontifex,1–450 CE,2,Paulus,paulus
+pontifex,1–450 CE,3,praetor,praetor
+pontifex,1–450 CE,4,designo,designo
+pontifex,1–450 CE,5,consul,consul
+pontifex,1–450 CE,6,Cornelius,cornelius
+pontifex,1–450 CE,7,praepositus,praepositus
+pontifex,1–450 CE,8,magistratus,magistratus
+pontifex,1–450 CE,9,Marcus,marcus
+pontifex,1–450 CE,10,A.,a.
+pontifex,450–900 CE,1,beo,beo
+pontifex,450–900 CE,2,sacerdos,sacerdos
+pontifex,450–900 CE,3,sedes,sedes
+pontifex,450–900 CE,4,nuper,nuper
+pontifex,450–900 CE,5,missa,missa
+pontifex,450–900 CE,6,beatus,beatus
+pontifex,450–900 CE,7,Paulus,paulus
+pontifex,450–900 CE,8,propero,propero
+pontifex,450–900 CE,9,princeps,princeps
+pontifex,450–900 CE,10,ciuis,ciuis
+potestas,450 BCE–1 BCE,1,arbitrium,arbitrium
+potestas,450 BCE–1 BCE,2,ditio,ditio
+potestas,450 BCE–1 BCE,3,libertas,libertas
+potestas,450 BCE–1 BCE,4,ius,ius
+potestas,450 BCE–1 BCE,5,maiestas,maiestas
+potestas,450 BCE–1 BCE,6,restituo,restituo
+potestas,450 BCE–1 BCE,7,beneficium,beneficium
+potestas,450 BCE–1 BCE,8,iussus,iussus
+potestas,450 BCE–1 BCE,9,iudicium,iudicium
+potestas,450 BCE–1 BCE,10,lex,lex
+potestas,1–450 CE,1,arbitrium,arbitrium
+potestas,1–450 CE,2,ditio,ditio
+potestas,1–450 CE,3,maiestas,maiestas
+potestas,1–450 CE,4,ius,ius
+potestas,1–450 CE,5,petitio,petitio
+potestas,1–450 CE,6,societas,societas
+potestas,1–450 CE,7,census,census
+potestas,1–450 CE,8,auctoritas,auctoritas
+potestas,1–450 CE,9,condicio,condicio
+potestas,1–450 CE,10,liberalitas,liberalitas
+potestas,450–900 CE,1,parens,parens
+potestas,450–900 CE,2,liberi,liberi
+potestas,450–900 CE,3,ius,ius
+potestas,450–900 CE,4,liber,liber
+potestas,450–900 CE,5,facultas,facultas
+potestas,450–900 CE,6,seruitus,seruitus
+potestas,450–900 CE,7,filius,filius
+potestas,450–900 CE,8,mater,mater
+potestas,450–900 CE,9,naturalis,naturalis
+potestas,450–900 CE,10,serua,serua

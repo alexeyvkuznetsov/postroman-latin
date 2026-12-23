@@ -1,0 +1,39 @@
+{
+  "period": "450–800 CE",
+  "corpus_sha256": {
+    "plain": "4c98b49a3f14f8ec5271762620728166b9681fed18ed80e36b1c946f20aa70e9",
+    "pos": "1a1874081cc3b186d24f399ec88357ab808fd00143cd5eaad284a20a58215086"
+  },
+  "gensim_version": "4.4.0",
+  "targets": {
+    "ciuitas": 4594,
+    "pontifex": 1539,
+    "potestas": 2715
+  },
+  "documents": 2105,
+  "sequences": 235433,
+  "representatives": {
+    "postroman_plain_mc5": 10,
+    "postroman_plain_mc50": 8,
+    "postroman_pos_mc5": 6,
+    "postroman_pos_mc50": 8
+  },
+  "runs_per_configuration": {
+    "postroman_plain_mc5": 10,
+    "postroman_plain_mc50": 10,
+    "postroman_pos_mc5": 10,
+    "postroman_pos_mc50": 10
+  },
+  "all_runs_available": true,
+  "reference": "McGillivray & Nowak (2025), p. 365, Table 5, DOI 10.1484/M.LVLT-EB.5.143311",
+  "comparison": "Top-10 raw tokens; case/v/u/j/i normalized and POS collapsed for overlap; no refill; published typo retained",
+  "stability": "pairwise Jaccard within each configuration, raw tokens; population SD; only available runs",
+  "context_window": 5,
+  "concordance_rows": 8848,
+  "sample_rows": 70,
+  "verified_xml_sample_rows": 70,
+  "xml_requested": true,
+  "xml_root_exists": true,
+  "sample_per_group": 5,
+  "limitations": "Cross-corpus comparison is descriptive; no alignment, no retraining, no automatic sense classification. XML examples must be checked against editions before quotation."
+}
