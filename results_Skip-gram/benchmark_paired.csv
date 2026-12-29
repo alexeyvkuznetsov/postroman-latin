@@ -1,7 +1,0 @@
-﻿model_a,model_b,common_items,accuracy_a,accuracy_b
-postroman_plain_mc5,postroman_plain_mc50,90,0.8333333333333334,0.8111111111111111
-postroman_plain_mc5,postroman_pos_mc5,410,0.8073170731707318,0.8292682926829268
-postroman_plain_mc5,postroman_pos_mc50,51,0.8823529411764706,0.8823529411764706
-postroman_plain_mc50,postroman_pos_mc5,34,0.8823529411764706,0.8823529411764706
-postroman_plain_mc50,postroman_pos_mc50,51,0.8627450980392157,0.8823529411764706
-postroman_pos_mc5,postroman_pos_mc50,34,0.8823529411764706,0.9117647058823529
